@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+venv/
+*.fasta   # optional: ignore test files if you don't want them in repo
