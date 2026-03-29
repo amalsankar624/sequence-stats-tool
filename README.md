@@ -17,3 +17,6 @@ A simple Python tool to extract basic statistics from a FASTA file.
    git clone https://github.com/yourusername/sequence-stats-tool.git
    cd sequence-stats-tool
 # sequence-stats-tool
+
+## License
+This project is licensed under the [MIT License](LICENSE).
