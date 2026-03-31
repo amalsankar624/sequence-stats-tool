@@ -4,7 +4,7 @@ A simple Python tool to extract basic statistics from a FASTA file.
 
 ## Features
 - Counts the number of sequences.
-- Reports minimum, maximum, and average sequence length.
+- Reports minimum, maximum, average and median sequence length also with N50 readings of the DNA sequences.
 - Displays GC content for each sequence.
 
 ## Requirements
